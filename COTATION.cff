@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Code and data for 'Precursor-Triggered Reconfiguration of Safety Contracts and Communication Structures for Safe Recovery in Multi-Agent Systems'"
+version: "v1.1.3"
+date-released: "2026-12-11"
+license: MIT
+repository-code: "https://github.com/TrKwb/Precursor-Reconfig-for-MAS-2026"
+authors:
+  - family-names: "Kawabe"
+    given-names: "Tohru"
+    affiliation: "Institute of Systems and Information Engineering, University of Tsukuba"
+    email: "kawabe@cs.tsukuba.ac.jp"
+    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.23076750"
+    description: "Concept DOI (all versions) on Zenodo"
+abstract: >-
+  Code and result files for a study of precursor-triggered reconfiguration of
+  safety contracts and communication structures in multi-agent systems:
+  split-conformal precursor detection, structure selection by matroid
+  contraction, Jacobi-type distributed MPC with discrete-time control barrier
+  function constraints, and a latched safety contract with a one-step shield.
+  The benchmark is a one-dimensional formation-keeping problem. Code is
+  released under the MIT License; result files under CC BY 4.0.
+keywords:
+  - conformal prediction
+  - control barrier function
+  - distributed model predictive control
+  - fault-tolerant control
+  - multi-agent systems
+  - structure reconfiguration
