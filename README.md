@@ -214,7 +214,7 @@ it reproduces the check values printed by the script and the published figure.
 
 ## License
 
-Code: MIT (see `LICENSE`). Result files in `results/`: CC BY 4.0.
+Codeand result files : MIT (see `LICENSE`). 
 
 ## Citation
 
